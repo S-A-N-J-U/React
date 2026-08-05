@@ -1,8 +1,12 @@
-
+import Chai from "./chai"
 function App() {
 
   return (
-  <h1>Sanju</h1>
+    <>
+    <Chai/>
+    <h1>Sanju</h1>
+    <p>Chai aur code</p>
+    </>
   )
 }
 
